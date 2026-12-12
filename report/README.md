@@ -2,9 +2,9 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
-- Lớp (L3A / L3B):
-- Domain đã chọn:
+- Họ tên và MSSV (hoặc tên nhóm): Mai Tuấn Anh - 2A202603574
+- Lớp (L3A / L3B): L3A
+- Domain đã chọn: Hỗ trợ học vụ & Quy chế sinh viên (Phòng Đào tạo)
 
 ## Video demo
 
@@ -17,6 +17,4 @@ Link video: <dán link Google Drive vào đây>
 
 | Công cụ | Dùng cho phần nào |
 | --- | --- |
-| | |
-
-Không dùng AI thì ghi "Không sử dụng".
+| Antigravity (Gemini) | Thiết kế bộ FAQ học vụ và bộ câu hỏi eval; cài đặt tính năng nâng cao C (`TurnLatencyObserver` + lệnh `voice-agent latency` + unit tests); rà soát tài liệu `ARCHITECTURE.md` và `docs/EVALUATION.md`. |
